@@ -1,6 +1,30 @@
+# IDE
+.idea/
+
+# Claude Code
+.claude/
+
+# Node
+node_modules/
+
+# Environment
+.env
+env.json
+
+# Firebase service config (regenerate with `flutterfire configure`)
+**/google-services.json
+**/GoogleService-Info.plist
+**/firebase_options.dart
+flutter-app/firebase.json
+
+# Firebase Functions build output
+firebase/functions/lib/
+
 # Miscellaneous
 *.class
 *.lock
+!pubspec.lock
+!package-lock.json
 *.log
 *.pyc
 *.swp
